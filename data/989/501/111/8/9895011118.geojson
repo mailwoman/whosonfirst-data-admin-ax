@@ -9,6 +9,19 @@
     "geom:bbox":"19.9173,60.13393,19.9173,60.13393",
     "geom:latitude":60.13393,
     "geom:longitude":19.9173,
+    "gn:admin1_code":"212",
+    "gn:admin2_code":"170",
+    "gn:asciiname":"Sviby",
+    "gn:country_code":"AX",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12225703,
+    "gn:latitude":60.13393,
+    "gn:longitude":19.9173,
+    "gn:modification_date":"2021-04-12",
+    "gn:name":"Sviby",
+    "gn:timezone":"Europe/Mariehamn",
     "iso:country":"AX",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85667843 (Jomala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12225703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12225703"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895011118,
-    "wof:lastmodified":1795735221,
+    "wof:lastmodified":1795932349,
     "wof:name":"Sviby",
     "wof:parent_id":85667843,
     "wof:placetype":"locality",

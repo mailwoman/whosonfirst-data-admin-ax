@@ -9,6 +9,19 @@
     "geom:bbox":"20.15245,59.99931,20.15245,59.99931",
     "geom:latitude":59.99931,
     "geom:longitude":20.15245,
+    "gn:admin1_code":"212",
+    "gn:admin2_code":"417",
+    "gn:asciiname":"Apallund",
+    "gn:country_code":"AX",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12225672,
+    "gn:latitude":59.99931,
+    "gn:longitude":20.15245,
+    "gn:modification_date":"2021-04-12",
+    "gn:name":"Apallund",
+    "gn:timezone":"Europe/Mariehamn",
     "iso:country":"AX",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85667875 (Lemland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12225672: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12225672"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895011117,
-    "wof:lastmodified":1795735221,
+    "wof:lastmodified":1795932349,
     "wof:name":"Apallund",
     "wof:parent_id":85667875,
     "wof:placetype":"locality",
