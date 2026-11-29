@@ -9,7 +9,20 @@
     "geom:bbox":"19.93341,60.16689,19.93341,60.16689",
     "geom:latitude":60.16689,
     "geom:longitude":19.93341,
+    "gn:admin1_code":"212",
+    "gn:admin2_code":"170",
+    "gn:asciiname":"Yomala",
+    "gn:country_code":"AX",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":13527044,
+    "gn:latitude":60.16689,
+    "gn:longitude":19.93341,
+    "gn:modification_date":"2025-10-02",
+    "gn:name":"Yomala",
     "gn:population":5789,
+    "gn:timezone":"Europe/Mariehamn",
     "iso:country":"AX",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85667843 (Jomala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527044: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527044"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011122,
-    "wof:lastmodified":1795735221,
+    "wof:lastmodified":1795932349,
     "wof:name":"Yomala",
     "wof:parent_id":85667843,
     "wof:placetype":"locality",
